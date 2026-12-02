@@ -503,6 +503,7 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) and [@realS
 - [NitroFeed](https://getapps.cafe/app/nitrofeed) : a desktop RSS reader that pulls the full article into the reader, plays podcasts inline and can summarize with your own AI key ![Windows][Windows icon]![Mac][Mac icon]![AI][AI icon]
 - [Newsbin](https://xetabit.com/apps/newsbin/) : a native RSS reader for iPhone, iPad, Mac and Apple Watch with optional on-device AI, free to try [![iPhone][iPhone icon]](https://apps.apple.com/us/app/newsbin/id6737723338)[![Mac][Mac icon]](https://apps.apple.com/us/app/newsbin/id6737723338)
 - [Feedler](https://feedlerapp.com/) : a smart RSS reader with an in-house full-article parser and cross-source Trending Stories, free for five feeds then €9.99/year [![iPhone][iPhone icon]](https://apps.apple.com/app/id6777101828)
+- [Feedlight](https://www.feedlight.app) : a private RSS reader for Mac with AI key points and chat on a local model (Ollama) and read aloud with the Mac's built-in voices [![Mac][Mac icon]](https://github.com/Nishanshetty/feedlight/releases/latest)[![Open-Source Software][oss icon]](https://github.com/Nishanshetty/feedlight)![Freeware][freeware icon]![AI][AI icon]
 
 ### Wechat Mini Apps
 
