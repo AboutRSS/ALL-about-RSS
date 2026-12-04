@@ -611,6 +611,7 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) and [@realS
 - [IntelCue RSS Reader](https://www.intelcue.ai/tools/rss-reader): free web reader with no signup and no feed limit, keeps subscriptions, read marks and saved items in browser local storage, auto-discovers a feed from a site URL, and supports OPML import/export, full-text search and a keyword watchlist ![Online][Online icon]![Freeware][freeware icon]
 - [Feeddi](https://feeddi.com/) ![Online][Online icon][![Android][Android icon]](https://play.google.com/store/apps/details?id=com.feeddi)[![Chrome][Chrome icon]](https://chromewebstore.google.com/detail/feeddide-abone-ol/hdiigdlnndhpjdcjbgddiddnboobphpc)[![Firefox][Firefox icon]](https://addons.mozilla.org/addon/subscribe-in-feeddi/)![Freeware][freeware icon]
 - [Sublime Feed](https://sublimefeed.com/) : an RSS reader without unread counts, free for five feeds then $4/month or $40/year ![Online][Online icon]
+- [Driftpost](https://driftpost.app/): a calm web reader with no account; feeds, read status and settings stay in your browser, feeds are fetched through a proxy so sites don't see your IP, and tracking pixels are removed. OPML import/export ![Online][Online icon][![Open-Source Software][oss icon]](https://github.com/ba1234scx234s/driftpost)![Freeware][freeware icon]
 
 ### Self Hosted Readers
 - [Matcha - Daily RSS Digest](https://github.com/piqoni/matcha) <sup>[1298](https://t.me/s/aboutrss/1298)</sup> [![Open-Source Software][oss icon]](https://github.com/piqoni/matcha)![AI][AI icon]
@@ -668,6 +669,7 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) and [@realS
 - [FeedThing](https://github.com/xurble/FeedThing) : a Django reader with a two-pane catch-up model and river-of-news folders, self-hosted on gunicorn [![Open-Source Software][oss icon]](https://github.com/xurble/FeedThing)![Freeware][freeware icon]
 - [Tuvix](https://tuvix.app/) : an open-source RSS aggregator, self-host it or use the free hosted app [![Online][Online icon]](https://feed.tuvix.app/)[![Open-Source Software][oss icon]](https://github.com/TechSquidTV/Tuvix-RSS)
 - [Simple Feed Reader](https://github.com/larspohlmann/simple-feed-reader) : a self-hosted multi-user reader with full-text extraction, email digests and Bluesky/Mastodon timelines and lists as feeds, Docker Compose deploy [![Open-Source Software][oss icon]](https://github.com/larspohlmann/simple-feed-reader)
+- [Driftpost](https://github.com/ba1234scx234s/driftpost): a calm web reader that runs on a free Cloudflare account, with everything stored in the browser ([self-hosting guide](https://github.com/ba1234scx234s/driftpost/blob/main/docs/SELF-HOSTING.md)) [![Open-Source Software][oss icon]](https://github.com/ba1234scx234s/driftpost)
 
 ### RSS Reader in Email System
 
