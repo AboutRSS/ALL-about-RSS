@@ -1049,7 +1049,8 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) and [@realS
 - [OpenRSS](https://openrss.org/) <sup>[1275](https://t.me/s/aboutrss/1275)</sup> ![Freeware][freeware icon]
 - [RSS Worker](https://github.com/yllhwa/RSSWorker) <sup>[1379](https://t.me/s/aboutrss/1379)</sup> [![Open-Source Software][oss icon]](https://github.com/yllhwa/RSSWorker)
 - [mkfd](https://github.com/TBosak/mkfd)
-- [NebulaPicker](https://github.com/djsilva99/nebulapicker) [![Open-Source Software][oss icon]](https://github.com/djsilva99/nebulapicker)
+- [NebulaPicker](https://github.com/djsilva99/nebulapicker) [![Open-Source Software][oss icon]](https://github.com/djsilva99/nebulapicker)- [WhatsHot](https://whatshot.top/developers#rss): RSS feeds for trending lists and newsflash streams from 400+ Chinese websites (Weibo, Zhihu, Bilibili and more), no login needed [![Open-Source Software][oss icon]](https://github.com/alisen39/whatshot)![Freeware][freeware icon]
+
 
 #### software release tracking
 
