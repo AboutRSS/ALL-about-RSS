@@ -1763,6 +1763,7 @@ So a new user can see something other than a wall of raw XML.  Note that XSLT is
 - [OPML-compatible apps list](http://opml.org/compatibleApps.opml) <sup>[1216](https://t.me/s/aboutrss/1216)</sup>
 - [Little Outliner](http://littleoutliner.com/) <sup>[1055](https://t.me/s/aboutrss/1055)</sup>: browse and edit OPML files.
 - [opml-editor](https://opml.imadij.com/) <sup>[1467](https://t.me/s/aboutrss/1467)</sup> [![Open-Source Software][oss icon]](https://github.com/imdj/opml-editor)
+- [Kit OPML feed URL check](https://kit.chcbz.net/tools/podcast-opml-feed-url-preflight/): locate missing, blank or invalid xmlUrl values in a local subscription export without fetching feeds.
 
 ## 📦 Feed Resources/Providers/Recommendations
 
