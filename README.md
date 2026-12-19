@@ -703,6 +703,7 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) and [@realS
 - [osmos::feed](https://github.com/osmoscraft/osmosfeed) <sup>[1012](https://t.me/s/aboutrss/1012)</sup>: a web-based RSS reader running entirely on GitHub [![Open-Source Software][oss icon]](https://github.com/osmoscraft/osmosfeed)![Freeware][freeware icon]
 - [RSSeveryday](https://github.com/GuangzheJiang/rss_everyday) <sup>[1016](https://t.me/s/aboutrss/1016)</sup> [![Open-Source Software][oss icon]](https://github.com/GuangzheJiang/rss_everyday)![Freeware][freeware icon]
 - [Bubo reader](https://github.com/georgemandis/bubo-rss): a hyper-minimalist RSS and JSON feed reader you can deploy on Netlify or Glitch [![Open-Source Software][oss icon]](https://github.com/georgemandis/bubo-rss)![Freeware][freeware icon]([Deploy on Github](https://github.com/kevinfiol/reader)-personal fork)
+- [Signal Brief](https://signal-brief-e8i.pages.dev/en/live/?utm_source=list_aboutrss): an RSS reader that groups Chinese and English reports by story and publishes a static digest with GitHub Actions [![Open-Source Software][oss icon]](https://github.com/ChengTang1205/signal-brief)![Freeware][freeware icon]
 
 ### RSS services powered by utilizing Notion
 
