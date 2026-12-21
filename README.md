@@ -2134,6 +2134,7 @@ So a new user can see something other than a wall of raw XML.  Note that XSLT is
 - [Podbase](https://podba.se/validate/) <sup>[621](https://t.me/s/aboutrss/621)</sup>
 - [Cast Feed Validator](https://castfeedvalidator.com/) <sup>[621](https://t.me/s/aboutrss/621)</sup>
 - [The Podcast App RSS Validator](https://thepodcastapp.dev/tools/rss-validator)
+- [Podcast Preflight Starter](https://github.com/dodamyofficial/podcast-preflight): a free MIT-licensed Python CLI that checks 10 core podcast RSS feed rules (feed XML, iTunes namespace, show metadata, enclosures, episode GUIDs) [![Open-Source Software][oss icon]](https://github.com/dodamyofficial/podcast-preflight)![Freeware][freeware icon]
 
 ## Podcast RSS feed submission page for audio platforms
 
