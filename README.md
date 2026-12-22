@@ -1618,6 +1618,7 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) and [@realS
 - [Feed Filter Maker](https://feed.janicek.co/) <sup>[1279](https://t.me/s/aboutrss/1279)</sup>
 - [Feed Rinse](http://feedrinse.com/index-old.php): filter items out by keyword, author or category; the link goes to the pre-2.0 site, which is still the only working one ![Freeware][freeware icon]
 - [rss-lambda](https://rss-lambda.ktachibana.party/) <sup>[1405](https://t.me/s/aboutrss/1405)</sup> [![Open-Source Software][oss icon]](https://github.com/k-t-corp/rss-lambda)
+- [Feed Disclosures](https://timkeeeeeen.github.io/feed-disclosures/scan.html): scan a saved RSS or Atom file for sponsorship and affiliate disclosures and export matching excerpts to CSV ![Freeware][freeware icon]
 
 ### Combine multiple feeds into one
 
