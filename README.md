@@ -781,6 +781,7 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) and [@realS
 - [Apple Developer Forum](https://developer.apple.com/news/?id=n33tv3lm) <sup>[1042](https://t.me/s/aboutrss/1042)</sup>
 - [Odysee](https://odysee.com/@Odysee:8/odysee-rss:4?r=jPVaXdN5LXrmMYrGQvJzQmrztE4sDnxy)
 - [RSS3 - The Feed of Web3](https://twitter.com/rss3_/status/1539749435835662336) <sup>[1223](https://t.me/s/aboutrss/1223)</sup>
+- [Moot](https://moot.fyi/api#rss)
 - ………
 
 ## 🧾Other Lists that Collect RSS Things
