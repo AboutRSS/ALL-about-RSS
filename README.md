@@ -1857,6 +1857,7 @@ So a new user can see something other than a wall of raw XML.  Note that XSLT is
 - [MoreRSS](https://morerss.com/index.php) <sup>[1442](https://t.me/s/aboutrss/1442)</sup>
 - [Awesome RSSHub Routes](https://github.com/JackyST0/awesome-rsshub-routes) [![Open-Source Software][oss icon]](https://github.com/JackyST0/awesome-rsshub-routes) ![Freeware][freeware icon]
 - [MyFeed](https://myfeed.space/explore) : 103 public topic feeds (AI, Rust, security, privacy and more), each built from hundreds of RSS sources and news outlets and AI-picked into one feed; every topic publishes its own RSS, e.g. [AI](https://myfeed.space/ai/rss.xml), [Rust](https://myfeed.space/rust/rss.xml) and [Privacy](https://myfeed.space/explore/privacy/rss.xml) ![Online][Online icon]![AI][AI icon]
+- [FinHot](https://finhot.wangdada8208.xyz/en): bilingual (EN/ZH) financial news and event aggregator combining China and global sources into clustered timelines, daily/weekly/monthly briefings, public [EN](https://finhot.wangdada8208.xyz/en/feed.xml) and [ZH](https://finhot.wangdada8208.xyz/feed.xml) RSS feeds, OpenAPI 3.1 REST API, and a zero-auth remote MCP server. ![Freeware][freeware icon]![Online][Online icon][![MCP][MCP icon]](https://finhot.wangdada8208.xyz/en/agent)
 
 ### Aggregators of Indieblogs
 
