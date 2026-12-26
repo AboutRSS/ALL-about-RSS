@@ -1026,6 +1026,7 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) and [@realS
 - [Castbee](https://castbee.net/) <sup>[864](https://t.me/s/aboutrss/864), [883](https://t.me/s/aboutrss/883)</sup> ![Online][Online icon][![Chrome][Chrome icon]](https://chrome.google.com/webstore/detail/castbee-news-subscriber/pmggohjclghclepgangbbgakapljlnnc)
 - [InBrief](https://github.com/frankzch/ai-news-brief) [![Open-Source Software][oss icon]](https://github.com/frankzch/ai-news-brief)![AI][AI icon]
 - [Trace](https://www.yourtrace.online/): tech and AI news from 100+ sources (RSS/Atom feeds, Hacker News, Reddit, Product Hunt), merged into one story per event with every source linked; a web page, a daily email and public daily briefs, self-hostable with Docker Compose [![Online][Online icon]](https://www.yourtrace.online/)[![Chrome][Chrome icon]](https://chromewebstore.google.com/detail/trace-ai-tech-news-in-eve/cblkklekbejbbpcaihfogdmaoofmikbk)[![Open-Source Software][oss icon]](https://github.com/TarunTomar122/trace)![Freeware][freeware icon]![AI][AI icon][![MCP][MCP icon]](https://www.yourtrace.online/agents)
+- [Tamis](https://tamis.blog/): follows 47,000 independent blogs through their feeds and keeps the best 2% of new posts, by topic; every topic has its own RSS feed (every post, one a day or one a week) [![Online][Online icon]](https://tamis.blog/)![AI][AI icon]
 
 ## 🛠 RSS Feed Generation
 
