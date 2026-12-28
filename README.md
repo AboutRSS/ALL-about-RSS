@@ -1591,6 +1591,7 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) and [@realS
 - ~~[RSS of only top-level comments](https://www.reddit.com/r/rss/comments/ekffc2/is_it_possible_to_have_an_rss_of_only_toplevel/)~~ <sup>[341](https://t.me/s/aboutrss/341)</sup>
 - ~~[reddit.0qz.fun](https://reddit.0qz.fun/)~~ <sup>[555](https://t.me/s/aboutrss/555)</sup>: improved reddit rss feed supports videos, gifs, and images
 - ~~[Reddit Top RSS](https://reddit-top-rss.herokuapp.com/)~~ <sup>[1206](https://t.me/s/aboutrss/1206)</sup> [![Open-Source Software][oss icon]](https://github.com/johnwarne/reddit-top-rss/)
+- [UpvotePulse](https://upvotepulse.com/guides/reddit-rss-to-private-atom/): private Atom feeds for subreddit posts and keyword searches (paid)
 
 ### Tumblr RSS fix
 
