@@ -613,6 +613,7 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) and [@realS
 - [Feeddi](https://feeddi.com/) ![Online][Online icon][![Android][Android icon]](https://play.google.com/store/apps/details?id=com.feeddi)[![Chrome][Chrome icon]](https://chromewebstore.google.com/detail/feeddide-abone-ol/hdiigdlnndhpjdcjbgddiddnboobphpc)[![Firefox][Firefox icon]](https://addons.mozilla.org/addon/subscribe-in-feeddi/)![Freeware][freeware icon]
 - [Sublime Feed](https://sublimefeed.com/) : an RSS reader without unread counts, free for five feeds then $4/month or $40/year ![Online][Online icon]
 - [FeedNest](https://www.feednest.com/) : a hosted RSS reader for sites, blogs, podcasts and YouTube channels, with a free tier of 150 feeds, and an MCP server ![Online][Online icon][![iOS][iPhone icon]](https://apps.apple.com/app/id6770888729)[![Android][Android icon]](https://play.google.com/store/apps/details?id=com.feednest.android.app)[![MCP][MCP icon]](https://www.feednest.com/integrations)
+- [Foogle Reader](https://reader.antderosa.com/) : a Google Reader clone with folders, unread counts, keyboard navigation and OPML import; chronological, no algorithm ![Online][Online icon][![Open-Source Software][oss icon]](https://github.com/soupsoup/google-reader-clone)![Freeware][freeware icon]
 - [Canopy Reader](https://canopyreader.com/) : a reader for RSS/Atom feeds, email newsletters, podcasts and YouTube channels in one timeline; sign-in with a random account code, no email address; publisher media stays off until you load it; OPML import/export; paid, with a free demo ![Online][Online icon]
 
 ### Self Hosted Readers
@@ -672,6 +673,7 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) and [@realS
 - [Tuvix](https://tuvix.app/) : an open-source RSS aggregator, self-host it or use the free hosted app [![Online][Online icon]](https://feed.tuvix.app/)[![Open-Source Software][oss icon]](https://github.com/TechSquidTV/Tuvix-RSS)
 - [Simple Feed Reader](https://github.com/larspohlmann/simple-feed-reader) : a self-hosted multi-user reader with full-text extraction, email digests and Bluesky/Mastodon timelines and lists as feeds, Docker Compose deploy [![Open-Source Software][oss icon]](https://github.com/larspohlmann/simple-feed-reader)
 - [Krss](https://github.com/kue02/Krss) : a self-hosted RSS reader that ships as a single binary with SQLite, with built-in AI summaries and translation, an automation rule engine, multi-view reading and an MCP server [![Open-Source Software][oss icon]](https://github.com/kue02/Krss)![Freeware][freeware icon]![AI][AI icon][![MCP][MCP icon]](https://github.com/kue02/Krss#readme)
+- [Foogle Reader](https://github.com/soupsoup/google-reader-clone) : a self-hosted Google Reader clone with folders, unread counts, keyboard navigation and OPML import, built with React and Supabase [![Open-Source Software][oss icon]](https://github.com/soupsoup/google-reader-clone)![Freeware][freeware icon]
 
 ### RSS Reader in Email System
 
