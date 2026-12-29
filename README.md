@@ -1361,6 +1361,7 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) and [@realS
 - [rssto.email](https://rssto.email/) <sup>[1159](https://t.me/s/aboutrss/1159)</sup> [![Open-Source Software][oss icon]](https://github.com/aksh-at/rsstoemail)![Freeware][freeware icon]
 - [RSS Alerts](https://rssalert.operand.ai/) <sup>[1248](https://t.me/s/aboutrss/1248)</sup> ![Freeware][freeware icon]
 - [FeedSubscription](https://feedsubscription.com/) <sup>[1334](https://t.me/s/aboutrss/1334)</sup>
+- [rssbot](https://github.com/prdai/rssbot): a self-hosted Cloudflare Worker that sends one email per new RSS/Atom/RDF item. [![Open-Source Software][oss icon]](https://github.com/prdai/rssbot)
 
 ### RSS2NEWSLETTER
 
