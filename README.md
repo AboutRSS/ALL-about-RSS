@@ -504,6 +504,7 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) and [@realS
 - [Newsbin](https://xetabit.com/apps/newsbin/) : a native RSS reader for iPhone, iPad, Mac and Apple Watch with optional on-device AI, free to try [![iPhone][iPhone icon]](https://apps.apple.com/us/app/newsbin/id6737723338)[![Mac][Mac icon]](https://apps.apple.com/us/app/newsbin/id6737723338)
 - [Feedler](https://feedlerapp.com/) : a smart RSS reader with an in-house full-article parser and cross-source Trending Stories, free for five feeds then €9.99/year [![iPhone][iPhone icon]](https://apps.apple.com/app/id6777101828)
 - [Feedlight](https://www.feedlight.app) : a private RSS reader for Mac with AI key points and chat on a local model (Ollama) and read aloud with the Mac's built-in voices [![Mac][Mac icon]](https://github.com/Nishanshetty/feedlight/releases/latest)[![Open-Source Software][oss icon]](https://github.com/Nishanshetty/feedlight)![Freeware][freeware icon]![AI][AI icon]
+- [Yomi Reader](https://reader.yomilab.app/) : a calm, local-only open-source desktop RSS reader with stations, clean reader mode, book-style themes, local Markdown sync, and optional MCP support [![Mac][Mac icon]](https://reader.yomilab.app/download/)[![Windows][Windows icon]](https://reader.yomilab.app/download/)[![Linux][Linux icon]](https://reader.yomilab.app/download/)[![Open-Source Software][oss icon]](https://github.com/yomilab/yomi-rss-reader)![Freeware][freeware icon][![MCP][MCP icon]](https://reader.yomilab.app/assistant/)
 
 ### Wechat Mini Apps
 
