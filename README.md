@@ -616,6 +616,7 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) and [@realS
 - [FeedNest](https://www.feednest.com/) : a hosted RSS reader for sites, blogs, podcasts and YouTube channels, with a free tier of 150 feeds, and an MCP server ![Online][Online icon][![iOS][iPhone icon]](https://apps.apple.com/app/id6770888729)[![Android][Android icon]](https://play.google.com/store/apps/details?id=com.feednest.android.app)[![MCP][MCP icon]](https://www.feednest.com/integrations)
 - [Canopy Reader](https://canopyreader.com/) : a reader for RSS/Atom feeds, email newsletters, podcasts and YouTube channels in one timeline; sign-in with a random account code, no email address; publisher media stays off until you load it; OPML import/export; paid, with a free demo ![Online][Online icon]
 - [Foogle Reader](https://reader.antderosa.com/) : a Google Reader clone with folders, unread counts, keyboard navigation and OPML import; chronological, no algorithm ![Online][Online icon][![Open-Source Software][oss icon]](https://github.com/soupsoup/google-reader-clone)![Freeware][freeware icon]
+- [RSS Aggregator](https://rssaggregator.com/) : a free browser-based RSS/Atom reader with curated source discovery, folders, saved articles, OPML import/export and related-story clusters; no account required ![Online][Online icon]![Freeware][freeware icon]
 
 ### Self Hosted Readers
 - [Matcha - Daily RSS Digest](https://github.com/piqoni/matcha) <sup>[1298](https://t.me/s/aboutrss/1298)</sup> [![Open-Source Software][oss icon]](https://github.com/piqoni/matcha)![AI][AI icon]
@@ -1717,6 +1718,7 @@ So a new user can see something other than a wall of raw XML.  Note that XSLT is
 - [IntelCue RSS Finder](https://www.intelcue.ai/tools/rss-finder): paste any site URL and get its RSS/Atom feed URLs, no signup ![Online][Online icon]![Freeware][freeware icon]
 - [Find a Feed @ Sponder](https://sponder.app/find-feed): Paste any URL to discover its RSS and Atom feeds ![Online][Online icon]![Freeware][freeware icon]
 - [Find a Podcast Feed @ Sponder](https://sponder.app/find-podcast): Get the RSS feed of any podcast from its website or directory link ![Online][Online icon]![Freeware][freeware icon]
+- [RSS Aggregator Feed Finder](https://rssaggregator.com/rss-feed-finder/): find and copy the feed URLs of a website or YouTube channel, with a feed preview, no signup ![Online][Online icon]![Freeware][freeware icon]
 
 ### Subscribing Button
 
