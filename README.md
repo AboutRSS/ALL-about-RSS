@@ -617,6 +617,7 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) and [@realS
 - [Canopy Reader](https://canopyreader.com/) : a reader for RSS/Atom feeds, email newsletters, podcasts and YouTube channels in one timeline; sign-in with a random account code, no email address; publisher media stays off until you load it; OPML import/export; paid, with a free demo ![Online][Online icon]
 - [Foogle Reader](https://reader.antderosa.com/) : a Google Reader clone with folders, unread counts, keyboard navigation and OPML import; chronological, no algorithm ![Online][Online icon][![Open-Source Software][oss icon]](https://github.com/soupsoup/google-reader-clone)![Freeware][freeware icon]
 - [RSS Aggregator](https://rssaggregator.com/) : a free browser-based RSS/Atom reader with curated source discovery, folders, saved articles, OPML import/export and related-story clusters; no account required ![Online][Online icon]![Freeware][freeware icon]
+- [ownfeed](https://ownfeed.page/directory/home) : a calm feed of people you choose across YouTube, X, Instagram, newsletters, podcasts and blogs, with OPML import; the feed ends ![Online][Online icon]
 
 ### Self Hosted Readers
 - [Matcha - Daily RSS Digest](https://github.com/piqoni/matcha) <sup>[1298](https://t.me/s/aboutrss/1298)</sup> [![Open-Source Software][oss icon]](https://github.com/piqoni/matcha)![AI][AI icon]
