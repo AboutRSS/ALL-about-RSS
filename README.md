@@ -2150,6 +2150,7 @@ So a new user can see something other than a wall of raw XML.  Note that XSLT is
 - [Podbase](https://podba.se/validate/) <sup>[621](https://t.me/s/aboutrss/621)</sup>
 - [Cast Feed Validator](https://castfeedvalidator.com/) <sup>[621](https://t.me/s/aboutrss/621)</sup>
 - [The Podcast App RSS Validator](https://thepodcastapp.dev/tools/rss-validator)
+- [Arcmira Podcast RSS & Podcasting 2.0 Linter Lab](https://arcmira.com/speech-glossary/media-intel/podcast-rss-feed) - Free browser validator checking 33 `<podcast:transcript>` and enclosure tag rules plus DAI ad-stitch timestamp drift
 
 ## Podcast RSS feed submission page for audio platforms
 
