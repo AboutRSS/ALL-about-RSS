@@ -1181,6 +1181,7 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) and [@realS
 - [TelegramRSS](https://tg.i-c-a.su/) <sup>[569](https://t.me/s/aboutrss/569)</sup> [![Open-Source Software][oss icon]](https://github.com/xtrime-ru/TelegramRSS)![Freeware][freeware icon]
 - [Metogram](https://metogram.com/) <sup>[696](https://t.me/s/aboutrss/696)</sup>
 - [tg-archive](https://github.com/knadh/tg-archive) [![Open-Source Software][oss icon]](https://github.com/knadh/tg-archive)
+- [Treehouse](https://treehouse.im/en/rss): website and RSS feed for a Telegram channel, set up by its owner. The feed is part of the paid plan.
 
 #### 9GAG
 
