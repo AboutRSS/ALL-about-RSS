@@ -676,6 +676,7 @@ Inspired by [Awesome lists](https://github.com/sindresorhus/awesome) and [@realS
 - [Simple Feed Reader](https://github.com/larspohlmann/simple-feed-reader) : a self-hosted multi-user reader with full-text extraction, email digests and Bluesky/Mastodon timelines and lists as feeds, Docker Compose deploy [![Open-Source Software][oss icon]](https://github.com/larspohlmann/simple-feed-reader)
 - [Krss](https://github.com/kue02/Krss) : a self-hosted RSS reader that ships as a single binary with SQLite, with built-in AI summaries and translation, an automation rule engine, multi-view reading and an MCP server [![Open-Source Software][oss icon]](https://github.com/kue02/Krss)![Freeware][freeware icon]![AI][AI icon][![MCP][MCP icon]](https://github.com/kue02/Krss#readme)
 - [Foogle Reader](https://github.com/soupsoup/google-reader-clone) : a self-hosted Google Reader clone with folders, unread counts, keyboard navigation and OPML import, built with React and Supabase [![Open-Source Software][oss icon]](https://github.com/soupsoup/google-reader-clone)![Freeware][freeware icon]
+- [Rovin](https://artist123487654.github.io/Rovin/en/) : a self-hosted RSS and Atom reader for Windows and Android with optional AI filtering and scheduled research [![Open-Source Software][oss icon]](https://github.com/artist123487654/Rovin)![AI][AI icon]
 
 ### RSS Reader in Email System
 
